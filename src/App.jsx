@@ -3,11 +3,10 @@ import { useState, useEffect, useRef } from "react";
 // ─── DATA ──────────────────────────────────────────────────────────────────────
 
 const heroImages = [
-  "https://images.unsplash.com/photo-1513885535751-8b9238bd345a?w=1400&q=80",
-  "https://images.unsplash.com/photo-1607344645866-009c320b63e0?w=1400&q=80",
-  "https://images.unsplash.com/photo-1549465220-1a8b9238cd48?w=1400&q=80",
-  "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=1400&q=80",
-  "https://images.unsplash.com/photo-1576155096178-0a3c8e9cefac?w=1400&q=80",
+  "https://i.pinimg.com/1200x/04/fa/8d/04fa8d54dae19c67b0b8bb775b290754.jpg",
+  "https://i.pinimg.com/736x/a4/d7/8e/a4d78e207065fe4ef4d598f19fd7677c.jpg",
+  "https://i.pinimg.com/736x/37/c3/26/37c326f5af37de397cd294a27993c7ad.jpg",
+  "https://i.pinimg.com/736x/14/52/7f/14527f7c5a2e37e94fe064754ea697af.jpg",
 ];
 
 const products = [
@@ -16,38 +15,35 @@ const products = [
     slug: "personalized-newspaper",
     title: "Personalized Newspaper",
     subtitle: "Tell their story like front-page news",
-    price: "₹499",
+    price: "₹199",
     emoji: "",
-    image: "https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=600&q=80",
+    image: "https://i.pinimg.com/1200x/6f/aa/0e/6faa0e41a2c169371125cd17089d3091.jpg",
     gallery: [
-      "https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=800&q=80",
-      "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?w=800&q=80",
-      "https://images.unsplash.com/photo-1491975474562-1f4e30bc9468?w=800&q=80",
+      "https://i.pinimg.com/736x/0d/a6/91/0da691f6c47fcb926c59814056a0616c.jpg",
+      "https://i.pinimg.com/736x/dd/0b/6e/dd0b6e7652cff33cb91206798fd45fce.jpg"
     ],
     description: "Turn any memory into a vintage newspaper front page. Perfect for birthdays, anniversaries, or milestones. We design a full newspaper layout with their photos, your personal message, and a custom headline that tells their unique story.",
-    sizes: ["A4", "A3", "Tabloid Size"],
-    borders: ["Classic Black", "Vintage Brown", "White Clean"],
-    materials: ["Matte Paper", "Glossy Paper", "Canvas Print"],
+    sizes: ["A4", "A3", "Tabloid Size(280 × 430 mm)", "Broadsheet(380 × 600 mm)"],
+    borders: ["Potrait", "Landscape"],
+    materials: ["White paper", "Matte paper", "coated paper", "Bond paper"],
     photoCount: "2–8 photos",
     category: "print",
   },
   {
     id: 2,
     slug: "floral-calendar-cards",
-    title: "Illustrated Floral Calendar Cards",
+    title: "Personlized Calendar",
     subtitle: "Bloom through every month together",
-    price: "₹599",
+    price: "₹299",
     emoji: "",
-    image: "https://images.unsplash.com/photo-1606787366850-de6330128bfc?w=600&q=80",
+    image: "https://i.pinimg.com/1200x/81/e5/11/81e5111e9e1e780743beba10e74717fe.jpg",
     gallery: [
-      "https://images.unsplash.com/photo-1606787366850-de6330128bfc?w=800&q=80",
-      "https://images.unsplash.com/photo-1501004318641-b39e6451bec6?w=800&q=80",
-      "https://images.unsplash.com/photo-1490750967868-88df5691cc36?w=800&q=80",
+      "https://i.pinimg.com/1200x/91/c3/c4/91c3c418d50df9cd550e453354e3927e.jpg"
     ],
     description: "A set of 12 illustrated floral calendar cards, one for each month. Each card features hand-drawn botanical artwork with your special dates marked. A gift that keeps giving all year long.",
     sizes: ["Postcard 4×6", "Large 5×7", "Square 5×5"],
     borders: ["Floral Wreath", "Minimal Line", "Gold Foil Edge"],
-    materials: ["Thick Cardstock", "Linen Finish", "Recycled Paper"],
+    materials: ["Calender cards", "Spiral binding calender"],
     photoCount: "1 photo per card",
     category: "cards",
   },
@@ -56,18 +52,17 @@ const products = [
     slug: "vertical-frame",
     title: "Vertical Frame",
     subtitle: "A moment frozen in time, beautifully",
-    price: "₹699",
+    price: "₹299",
     emoji: "",
-    image: "https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?w=600&q=80",
+    image: "https://i.pinimg.com/1200x/1e/4d/24/1e4d2433127e85d7697e33b9353d3a17.jpg",
     gallery: [
-      "https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?w=800&q=80",
-      "https://images.unsplash.com/photo-1513519245088-0e12902e35ca?w=800&q=80",
-      "https://images.unsplash.com/photo-1549289524-06cf8837ace5?w=800&q=80",
+      "https://i.pinimg.com/1200x/55/a8/88/55a8886eb4dc7b7b3220460dcc6f9686.jpg",
+      ,
     ],
     description: "A premium vertical photo frame with custom text, dates, and decorative elements. Choose from wooden, metal, or acrylic finishes. Each frame is individually crafted and makes a stunning wall display.",
-    sizes: ["5×7 inch", "8×10 inch", "10×14 inch", "12×18 inch"],
-    borders: ["Wooden Natural", "Matte Black", "Rose Gold Metal", "Acrylic Clear"],
-    materials: ["Tempered Glass", "Acrylic Sheet", "UV Print"],
+    sizes: ["Mention the length and width of the frame in the notes"],
+    borders: ["wood border", "Plastic border", "Glass Border"],
+    materials: ["Normal", "Glass"],
     photoCount: "1–3 photos",
     category: "frame",
   },
@@ -76,18 +71,17 @@ const products = [
     slug: "photo-booth-strip",
     title: "Photo Booth Strip & Bow",
     subtitle: "Your favorite reel, wrapped in love",
-    price: "₹449",
+    price: "₹199",
     emoji: "",
-    image: "https://images.unsplash.com/photo-1542038784456-1ea8e935640e?w=600&q=80",
+    image: "https://i.pinimg.com/736x/46/87/c4/4687c4f1cc3d4d7babe00d407c229933.jpg",
     gallery: [
-      "https://images.unsplash.com/photo-1542038784456-1ea8e935640e?w=800&q=80",
-      "https://images.unsplash.com/photo-1527264935190-1401c51b5bbc?w=800&q=80",
-      "https://images.unsplash.com/photo-1529156069898-49953e39b3ac?w=800&q=80",
+      "https://i.pinimg.com/1200x/c3/20/3c/c3203c49cff68dd1acd6fa068c6f5c98.jpg",
+
     ],
     description: "A film-strip style collage of your best memories, printed on premium paper and tied with a satin bow. Comes in a clear sleeve. Perfect as a heartfelt gift or a cute room décor piece.",
-    sizes: ["2×6 Strip", "2×8 Strip", "3×8 Wide Strip"],
-    borders: ["Film Grain Dark", "White Clean", "Pastel Pink"],
-    materials: ["Glossy Photo Paper", "Matte Finish", "Linen Texture"],
+    sizes: ["2×6 Strip", "6x4 Strip", "4x6 Strip"],
+    borders: ["Film Grain Dark", "White Clean", "Pastel Pink",],
+    materials: ["Vintage Film strip", "Modern strip", "Memories strip",],
     photoCount: "3–6 photos",
     category: "print",
   },
@@ -96,18 +90,16 @@ const products = [
     slug: "personalized-photo-frame",
     title: "Personalized Photo Frame",
     subtitle: "Custom text, dates & your cherished photo",
-    price: "₹799",
+    price: "₹299",
     emoji: "",
-    image: "https://images.unsplash.com/photo-1509909756405-be0199881695?w=600&q=80",
+    image: "https://i.pinimg.com/736x/ef/78/9c/ef789c1b0b1c9ee0ec5588d250ff5469.jpg",
     gallery: [
-      "https://images.unsplash.com/photo-1509909756405-be0199881695?w=800&q=80",
-      "https://images.unsplash.com/photo-1513519245088-0e12902e35ca?w=800&q=80",
-      "https://images.unsplash.com/photo-1474552226712-ac0f0961a954?w=800&q=80",
+      "https://i.pinimg.com/736x/27/7b/23/277b2355f351377364235c41d4839c2c.jpg"
     ],
     description: "Our signature photo frame with full personalization — add names, special dates, a short message, and choose from dozens of design layouts. Available in multiple sizes and frame styles.",
     sizes: ["4×6 inch", "5×7 inch", "8×10 inch", "A4 Size"],
-    borders: ["Wooden Rustic", "Black Minimal", "White Elegant", "Floral Printed"],
-    materials: ["Glass Front", "Acrylic Sheet", "Canvas Mount"],
+    borders: ["wood border", "Plastic border", "Glass Border"],
+    materials: ["Normal", "Glass"],
     photoCount: "1–4 photos",
     category: "frame",
   },
@@ -116,19 +108,18 @@ const products = [
     slug: "customized-gift-hamper",
     title: "Customized Gift Hamper",
     subtitle: "Every layer a surprise, every piece a memory",
-    price: "₹1,299",
+    price: "₹999",
     emoji: "",
-    image: "https://images.unsplash.com/photo-1607082348824-0a96f2a4b9da?w=600&q=80",
+    image: "https://i.pinimg.com/1200x/c8/c0/a4/c8c0a47d0f616742997c583f88f9ac99.jpg",
     gallery: [
-      "https://images.unsplash.com/photo-1607082348824-0a96f2a4b9da?w=800&q=80",
-      "https://images.unsplash.com/photo-1543163521-1bf539c55dd2?w=800&q=80",
-      "https://images.unsplash.com/photo-1575489783928-35e06f41a8cf?w=800&q=80",
+      "https://i.pinimg.com/1200x/17/29/b3/1729b36e0b04779f98c8584d9069a19f.jpg",
+
     ],
     description: "A curated hamper combining multiple personalized items — a photo frame, printed cards, custom badges, chocolates, and handwritten notes. Wrapped in premium ribbon and a luxury box. Perfect for birthdays and anniversaries.",
-    sizes: ["Small (3 items)", "Medium (5 items)", "Large (8 items)"],
+    sizes: ["Small (3 items)", "Medium (5 items)", "Large (8 and more items)"],
     borders: ["Kraft Box", "Pink Luxury Box", "White Gift Box"],
     materials: ["Ribbon Wrapped", "Tissue Paper Lined", "Satin Interior"],
-    photoCount: "4–12 photos",
+    photoCount: "4–12 photos or things ",
     category: "hamper",
   },
   {
@@ -136,18 +127,18 @@ const products = [
     slug: "personalized-scrapbook",
     title: "Personalized Scrapbook Style",
     subtitle: "Pages that tell your beautiful story",
-    price: "₹999",
+    price: "₹399",
     emoji: "",
-    image: "https://images.unsplash.com/photo-1568430462989-44163eb1752f?w=600&q=80",
+    image: "https://i.pinimg.com/736x/34/4b/54/344b5411ce72313893734ea23878b18c.jpg",
     gallery: [
-      "https://images.unsplash.com/photo-1568430462989-44163eb1752f?w=800&q=80",
-      "https://images.unsplash.com/photo-1506880018603-83d5b814b5a6?w=800&q=80",
-      "https://images.unsplash.com/photo-1516483638261-f4dbaf036963?w=800&q=80",
+      "https://i.pinimg.com/1200x/60/1d/4c/601d4c5b70acf2c859565a680fffa8be.jpg",
+      "https://i.pinimg.com/736x/34/4b/54/344b5411ce72313893734ea23878b18c.jpg",
+      "https://i.pinimg.com/736x/34/4b/54/344b5411ce72313893734ea23878b18c.jpg",
     ],
     description: "A professionally designed scrapbook-style photo book with decorative elements, stickers, journaling spaces, and your photos printed in artistic layouts. Each page is uniquely designed — no two books are the same.",
     sizes: ["A5 (12 pages)", "A4 (20 pages)", "Square 8×8 (16 pages)"],
     borders: ["Floral Softcover", "Linen Hardcover", "Custom Printed Cover"],
-    materials: ["Gloss Pages", "Matte Pages", "Recycled Textured"],
+    materials: ["white sheet", "vintage paper", "Gloss Pages", "Matte Pages", "Recycled Textured"],
     photoCount: "10–40 photos",
     category: "book",
   },
@@ -156,18 +147,17 @@ const products = [
     slug: "customized-bouquet",
     title: "Customized Bouquet with Photos",
     subtitle: "Flowers that never fade, memories that last",
-    price: "₹849",
+    price: "₹199",
     emoji: "",
-    image: "https://images.unsplash.com/photo-1487530811176-3780de880c2d?w=600&q=80",
+    image: "https://i.pinimg.com/1200x/d3/15/a1/d315a14a098e24928c2a7162bed55f2d.jpg",
     gallery: [
-      "https://images.unsplash.com/photo-1487530811176-3780de880c2d?w=800&q=80",
-      "https://images.unsplash.com/photo-1520763185298-1b434c919102?w=800&q=80",
-      "https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?w=800&q=80",
+      "https://i.pinimg.com/736x/6f/39/9a/6f399a5bb3508bfc3221fa12f6152cc3.jpg",
+
     ],
     description: "A stunning bouquet of satin ribbon flowers with your photos printed on attached cards or embedded in the stems. Combined with premium faux flowers, this is a keepsake bouquet that lasts forever.",
     sizes: ["Mini (5 stems)", "Classic (10 stems)", "Grand (18 stems)"],
     borders: ["Satin Ribbon", "Lace Wrap", "Kraft Paper"],
-    materials: ["Satin Flowers", "Premium Foam Roses", "Mixed Blooms"],
+    materials: ["Things", "Chocolates", "Flowers", "Photo", "accessories", "All in one"],
     photoCount: "3–15 photos",
     category: "bouquet",
   },
@@ -381,9 +371,8 @@ const globalStyle = `
 `;
 
 // ─── NAVBAR ────────────────────────────────────────────────────────────────────
-function Navbar({ currentPage, setPage }) {
+function Navbar({ currentPage, setPage, onAbout, onContact }) {
   const [scrolled, setScrolled] = useState(false);
-  const [menuOpen, setMenuOpen] = useState(false);
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 60);
@@ -391,7 +380,26 @@ function Navbar({ currentPage, setPage }) {
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
 
-  const links = ["Home", "Collections", "Customized Gifts", "About", "Contact"];
+  const links = ["Home", "Collections", "About", "Contact"];
+
+  const handleNavClick = (link) => {
+    if (link === "Home") {
+      setPage("home");
+      window.scrollTo({ top: 0, behavior: "smooth" });
+      return;
+    }
+    if (link === "Collections") {
+      setPage("collections");
+      return;
+    }
+    if (link === "About") {
+      onAbout();
+      return;
+    }
+    if (link === "Contact") {
+      onContact();
+    }
+  };
 
   return (
     <nav
@@ -414,7 +422,10 @@ function Navbar({ currentPage, setPage }) {
       {/* Logo */}
       <div
         style={{ cursor: "pointer", display: "flex", alignItems: "center", gap: 10 }}
-        onClick={() => { setPage("home"); setMenuOpen(false); }}
+        onClick={() => {
+          setPage("home");
+          window.scrollTo({ top: 0, behavior: "smooth" });
+        }}
       >
         <div style={{
           width: 36, height: 36,
@@ -439,7 +450,7 @@ function Navbar({ currentPage, setPage }) {
         {links.map((l) => (
           <span
             key={l}
-            onClick={() => setPage(l === "Home" ? "home" : l === "Collections" ? "collections" : "home")}
+            onClick={() => handleNavClick(l)}
             style={{
               fontSize: 14,
               letterSpacing: "0.06em",
@@ -448,54 +459,13 @@ function Navbar({ currentPage, setPage }) {
               transition: "color 0.2s",
               paddingBottom: 2,
               borderBottom: "1px solid transparent",
-              display: window.innerWidth < 900 ? "none" : "block",
+              display: "block",
             }}
             onMouseEnter={e => { e.target.style.color = "#AF82BA"; e.target.style.borderBottomColor = "#AF82BA"; }}
             onMouseLeave={e => { e.target.style.color = "rgba(255,255,255,0.8)"; e.target.style.borderBottomColor = "transparent"; }}
           >{l}</span>
         ))}
       </div>
-
-      {/* Hamburger */}
-      <button
-        onClick={() => setMenuOpen(!menuOpen)}
-        style={{ background: "none", border: "none", display: "flex", flexDirection: "column", gap: 5, padding: 4 }}
-      >
-        <div className="hamburger-line" style={{ transform: menuOpen ? "rotate(45deg) translate(5px, 5px)" : "none" }} />
-        <div className="hamburger-line" style={{ opacity: menuOpen ? 0 : 1 }} />
-        <div className="hamburger-line" style={{ transform: menuOpen ? "rotate(-45deg) translate(5px, -5px)" : "none" }} />
-      </button>
-
-      {/* Mobile Menu */}
-      {menuOpen && (
-        <div style={{
-          position: "fixed",
-          top: 70,
-          left: 0,
-          right: 0,
-          background: "rgba(14,8,20,0.97)",
-          backdropFilter: "blur(20px)",
-          padding: "24px 40px 32px",
-          borderBottom: "1px solid rgba(174,130,186,0.2)",
-          animation: "fadeInUp 0.25s ease",
-        }}>
-          {links.map((l, i) => (
-            <div
-              key={l}
-              onClick={() => { setPage(l === "Home" ? "home" : "home"); setMenuOpen(false); }}
-              style={{
-                padding: "14px 0",
-                fontSize: 18,
-                color: "rgba(255,255,255,0.85)",
-                borderBottom: "1px solid rgba(174,130,186,0.1)",
-                cursor: "pointer",
-                animation: `slideInLeft 0.3s ease ${i * 0.06}s both`,
-                fontFamily: "'Palatino Linotype', serif",
-              }}
-            >{l}</div>
-          ))}
-        </div>
-      )}
     </nav>
   );
 }
@@ -1000,7 +970,7 @@ function CollectionsPage() {
 }
 
 // ─── HOME PAGE ─────────────────────────────────────────────────────────────────
-function HomePage({ setPage }) {
+function HomePage({ setPage, footerRef }) {
   const [selectedProduct, setSelectedProduct] = useState(null);
 
   return (
@@ -1135,7 +1105,7 @@ function HomePage({ setPage }) {
       </section>
 
       {/* Footer */}
-      <footer style={{
+      <footer ref={footerRef} style={{
         padding: "60px 40px 32px",
         background: "#08040f",
         borderTop: "1px solid rgba(174,130,186,0.1)",
@@ -1166,7 +1136,7 @@ function HomePage({ setPage }) {
             {/* Quick Links */}
             <div>
               <div style={{ fontSize: 11, letterSpacing: "0.2em", color: "#AF82BA", marginBottom: 16 }}>QUICK LINKS</div>
-              {["Home", "Collections", "Customized Gifts", "About Us", "Contact"].map(l => (
+              {["Home", "Collections", "About Us", "Contact"].map(l => (
                 <div key={l} style={{
                   fontSize: 14,
                   color: "rgba(255,255,255,0.5)",
@@ -1201,8 +1171,27 @@ function HomePage({ setPage }) {
               >
                 📸 @cozique_giftzz.__
               </a>
+              <div
+                style={{
+                  color: "rgba(255,255,255,0.5)",
+                  marginBottom: 10,
+                  fontSize: 14,
+                  lineHeight: 1.6,
+                }}
+              >
+                📍 Themaiyan street , Kavundampalayam, Coimbatore, Tamilnadu- 30
+              </div>
+              <div
+                style={{
+                  color: "rgba(255,255,255,0.5)",
+                  marginBottom: 14,
+                  fontSize: 14,
+                }}
+              >
+                📞 8248396659
+              </div>
               <a
-                href="https://wa.me/919999999999"
+                href="https://wa.me/918248396659"
                 target="_blank"
                 rel="noreferrer"
                 style={{
@@ -1246,16 +1235,48 @@ function HomePage({ setPage }) {
 // ─── APP ───────────────────────────────────────────────────────────────────────
 export default function App() {
   const [page, setPage] = useState("home");
+  const [scrollToFooter, setScrollToFooter] = useState(false);
+  const footerRef = useRef(null);
+
+  const handleAboutClick = () => {
+    setScrollToFooter(true);
+    if (page !== "home") {
+      setPage("home");
+      return;
+    }
+    footerRef.current?.scrollIntoView({ behavior: "smooth", block: "start" });
+    setScrollToFooter(false);
+  };
+
+  const handleContactClick = () => {
+    window.open("https://wa.me/918248396659", "_blank");
+  };
 
   useEffect(() => {
     window.scrollTo({ top: 0, behavior: "smooth" });
   }, [page]);
 
+  useEffect(() => {
+    if (page === "home" && scrollToFooter) {
+      const timer = setTimeout(() => {
+        footerRef.current?.scrollIntoView({ behavior: "smooth", block: "start" });
+        setScrollToFooter(false);
+      }, 0);
+
+      return () => clearTimeout(timer);
+    }
+  }, [page, scrollToFooter]);
+
   return (
     <>
       <style>{fadeInUp + globalStyle}</style>
-      <Navbar currentPage={page} setPage={setPage} />
-      {page === "home" && <HomePage setPage={setPage} />}
+      <Navbar
+        currentPage={page}
+        setPage={setPage}
+        onAbout={handleAboutClick}
+        onContact={handleContactClick}
+      />
+      {page === "home" && <HomePage setPage={setPage} footerRef={footerRef} />}
       {page === "collections" && <CollectionsPage />}
     </>
   );
